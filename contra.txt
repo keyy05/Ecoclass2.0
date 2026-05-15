@@ -1,0 +1,4 @@
+Usuario		Contraseña
+admin		admin123
+docente01	ecoclass1
+docente02	ecoclass2
